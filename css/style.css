@@ -1,0 +1,201 @@
+body{background-color: black;
+background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmFja2dyb3VuZCUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D&w=1000&q=80');
+background-size: cover;
+}
+
+.hat{color: whitesmoke;}
+
+.form-container {
+    margin: 50px auto;
+    max-width: 300px;
+    text-align: left;
+    font-family: sans-serif;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+#name-box {
+    width: 100%;
+    padding: 12px 16px;       
+    font-size: 16px;          
+    border: 2px solid #ccc;   
+    border-radius: 6px;       
+    box-sizing: border-box;   
+    outline: none;            
+    transition: border-color 0.3s ease; 
+}
+
+#name-box:focus {
+    border-color: #4a90e2;
+}
+/* Container Dashboard Card */
+.attendance-card {
+    background-color: #ffffff;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: left;
+}
+
+.attendance-card h2 {
+    margin-top: 0;
+    color: #1e222b;
+    border-bottom: 2px solid #f0f2f5;
+    padding-bottom: 10px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #4a5568;
+}
+
+/* Styled Name Input Box */
+#name-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#name-input:focus {
+    border-color: #61afef;
+}
+
+/* --- THE TOGGLE SWITCH CAPABILITIES --- */
+.toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.toggle-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* The actual clickable switch track */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+/* Hide the native browser checkbox */
+.switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The visual slider knob background */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #ef4444; /* Default color: red for "No" */
+    transition: .3s;
+}
+
+/* The white internal moving circle */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px; width: 26px;
+    left: 4px; bottom: 4px;
+    background-color: white;
+    transition: .3s;
+}
+
+/* When checked: turn track green and move knob right */
+input:checked + .slider {
+    background-color: #10b981; /* Green for "Yes" */
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Makes the sharp corners rounded */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/* --- THE SUBMIT BUTTON --- */
+#submit-btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#submit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* --- THE ATTENDEE LIST --- */
+.attendee-section {
+    margin-top: 30px;
+    border-top: 2px solid #f0f2f5;
+    padding-top: 20px;
+}
+
+.attendee-section h3 {
+    font-size: 16px;
+    color: #4a5568;
+    margin-bottom: 12px;
+}
+
+#attendee-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#attendee-list li {
+    background-color: #f8fafc;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #334155;
+    border-left: 4px solid #10b981; /* Small green accent strip */
+}
+
+#attendee-list li.empty-msg {
+    border-left: none;
+    color: #94a3b8;
+    font-style: italic;
+    background: none;
+    padding-left: 0;
+}

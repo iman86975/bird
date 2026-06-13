@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <center>
+        <h1 class="hat">welcome to event RSVP page</h1>
+    </center>
+    <br><br><br>
+    <div class="attendance-card">
+    <h2>Event RSVP</h2>
+    
+    <div class="input-group">
+        <label for="name-input">Your Name</label>
+        <input type="text" id="name-input" placeholder="Enter your full name...">
+    </div>
+
+    <div class="input-group">
+        <label>Will you be attending?</label>
+        <div class="toggle-container">
+            <span class="toggle-label no-label">No</span>
+            <label class="switch">
+                <input type="checkbox" id="attendance-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span class="toggle-label yes-label">Yes</span>
+        </div>
+    </div>
+
+    <button id="submit-btn" type="button">Submit RSVP</button>
+
+    <div class="attendee-section">
+        <h3>Confirmed Attendees</h3>
+        <ul id="attendee-list">
+            <li class="empty-msg">No one has RSVP'd yet.</li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>
